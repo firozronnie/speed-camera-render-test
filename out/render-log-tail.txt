@@ -1,35 +1,164 @@
-Bundling 6%
-Bundling 21%
-Bundling 32%
-Bundling 43%
-Bundling 54%
-Bundling 65%
-Bundling 70%
-Bundling 75%
-Bundling 80%
-Bundling 85%
-Bundling 91%
-Bundling 98%
-Bundling 100%
-Getting composition
-⚡️ Cached bundle. Subsequent renders will be faster.
-
-[31mAn error occurred:[39m
-[31m[41m[37m Error [39m[31m[49m[39m [31mYou must pass a React component to registerRoot(), but undefined was passed.[39m
-
-at [4mnode_modules/remotion/dist/esm/index.mjs:15404[24m
-[90m15402[39m │ [90mvar listeners5 = [];[39m
-[90m15403[39m │ [90mvar registerRoot = (comp) => {[39m
-15404 │   if (!comp) {
-[90m15405[39m │ [90m    throw new Error(`You must pass a React component to registerRoot(), but ${JSON.stringify(comp)} was passed.`);[39m
-[90m15406[39m │ [90m  }[39m
-[90m15407[39m │ [90m  if (Root) {[39m
-
-
-at [4msrc/index.ts:2[24m
-2 │ import {RemotionRoot} from './Root';
-[90m3[39m │ 
-[90m4[39m │ [90mregisterRoot(RemotionRoot);[39m
-[90m5[39m │ 
-[90mat __webpack_require__ [94m(webpack/bootstrap:18)[39m[90m[39m
-[90mat [94m(webpack/startup:5)[39m[90m[39m
+ndered 309/450, time remaining: 8s
+Rendered 310/450, time remaining: 8s
+Rendered 311/450, time remaining: 8s
+Rendered 311/450, time remaining: 8s
+Rendered 312/450, time remaining: 8s
+Rendered 313/450, time remaining: 8s
+Rendered 314/450, time remaining: 8s
+Rendered 315/450, time remaining: 8s
+Rendered 316/450, time remaining: 8s
+Rendered 317/450, time remaining: 8s
+Rendered 318/450, time remaining: 8s
+Rendered 319/450, time remaining: 8s
+Rendered 319/450, time remaining: 8s
+Rendered 320/450, time remaining: 8s
+Rendered 321/450, time remaining: 7s
+Rendered 322/450, time remaining: 7s
+Rendered 323/450, time remaining: 7s
+Rendered 324/450, time remaining: 7s
+Rendered 325/450, time remaining: 7s
+Rendered 326/450, time remaining: 7s
+Rendered 327/450, time remaining: 7s
+Rendered 327/450, time remaining: 7s
+Rendered 328/450, time remaining: 7s
+Rendered 329/450, time remaining: 7s
+Rendered 330/450, time remaining: 7s
+Rendered 331/450, time remaining: 7s
+Rendered 332/450, time remaining: 7s
+Rendered 333/450, time remaining: 7s
+Rendered 334/450, time remaining: 7s
+Rendered 335/450, time remaining: 7s
+Rendered 335/450, time remaining: 7s
+Rendered 336/450, time remaining: 7s
+Rendered 337/450, time remaining: 6s
+Rendered 338/450, time remaining: 6s
+Rendered 339/450, time remaining: 6s
+Rendered 340/450, time remaining: 6s
+Rendered 341/450, time remaining: 6s
+Rendered 342/450, time remaining: 6s
+Rendered 343/450, time remaining: 6s
+Rendered 343/450, time remaining: 6s
+Rendered 344/450, time remaining: 6s
+Rendered 345/450, time remaining: 6s
+Rendered 346/450, time remaining: 6s
+Rendered 347/450, time remaining: 6s
+Rendered 348/450, time remaining: 6s
+Rendered 349/450, time remaining: 6s
+Rendered 350/450, time remaining: 6s
+Rendered 351/450, time remaining: 6s
+Rendered 351/450, time remaining: 6s
+Rendered 352/450, time remaining: 6s
+Rendered 353/450, time remaining: 5s
+Rendered 354/450, time remaining: 5s
+Rendered 355/450, time remaining: 5s
+Rendered 356/450, time remaining: 5s
+Rendered 357/450, time remaining: 5s
+Rendered 358/450, time remaining: 5s
+Rendered 359/450, time remaining: 5s
+Rendered 359/450, time remaining: 5s
+Rendered 360/450, time remaining: 5s
+Rendered 361/450, time remaining: 5s
+Rendered 362/450, time remaining: 5s
+Rendered 363/450, time remaining: 5s
+Rendered 364/450, time remaining: 5s
+Rendered 365/450, time remaining: 5s
+Rendered 366/450, time remaining: 5s
+Rendered 367/450, time remaining: 5s
+Rendered 367/450, time remaining: 5s
+Rendered 368/450, time remaining: 5s
+Rendered 369/450, time remaining: 5s
+Rendered 370/450, time remaining: 4s
+Rendered 371/450, time remaining: 4s
+Rendered 372/450, time remaining: 4s
+Rendered 373/450, time remaining: 4s
+Rendered 374/450, time remaining: 4s
+Rendered 375/450, time remaining: 4s
+Rendered 375/450, time remaining: 4s
+Rendered 376/450, time remaining: 4s
+Rendered 377/450, time remaining: 4s
+Rendered 378/450, time remaining: 4s
+Rendered 379/450, time remaining: 4s
+Rendered 380/450, time remaining: 4s
+Rendered 381/450, time remaining: 4s
+Rendered 382/450, time remaining: 4s
+Rendered 383/450, time remaining: 4s
+Rendered 384/450, time remaining: 4s
+Rendered 384/450, time remaining: 4s
+Rendered 385/450, time remaining: 3s
+Rendered 386/450, time remaining: 3s
+Rendered 387/450, time remaining: 3s
+Rendered 388/450, time remaining: 3s
+Rendered 389/450, time remaining: 3s
+Rendered 390/450, time remaining: 3s
+Rendered 391/450, time remaining: 3s
+Rendered 392/450, time remaining: 3s
+Rendered 393/450, time remaining: 3s
+Rendered 393/450, time remaining: 3s
+Rendered 394/450, time remaining: 3s
+Rendered 395/450, time remaining: 3s
+Rendered 396/450, time remaining: 3s
+Rendered 397/450, time remaining: 3s
+Rendered 398/450, time remaining: 3s
+Rendered 399/450, time remaining: 3s
+Rendered 400/450, time remaining: 3s
+Rendered 401/450, time remaining: 2s
+Rendered 401/450, time remaining: 2s
+Rendered 402/450, time remaining: 2s
+Rendered 403/450, time remaining: 2s
+Rendered 404/450, time remaining: 2s
+Rendered 405/450, time remaining: 2s
+Rendered 406/450, time remaining: 2s
+Rendered 407/450, time remaining: 2s
+Rendered 407/450, time remaining: 2s
+Rendered 408/450, time remaining: 2s
+Rendered 409/450, time remaining: 2s
+Rendered 410/450, time remaining: 2s
+Rendered 411/450, time remaining: 2s
+Rendered 412/450, time remaining: 2s
+Rendered 413/450, time remaining: 2s
+Rendered 414/450, time remaining: 2s
+Rendered 415/450, time remaining: 2s
+Rendered 415/450, time remaining: 2s
+Rendered 416/450, time remaining: 2s
+Rendered 417/450, time remaining: 2s
+Rendered 418/450, time remaining: 1s
+Rendered 419/450, time remaining: 1s
+Rendered 420/450, time remaining: 1s
+Rendered 421/450, time remaining: 1s
+Rendered 422/450, time remaining: 1s
+Rendered 423/450, time remaining: 1s
+Rendered 424/450, time remaining: 1s
+Rendered 424/450, time remaining: 1s
+Rendered 425/450, time remaining: 1s
+Rendered 426/450, time remaining: 1s
+Rendered 427/450, time remaining: 1s
+Rendered 428/450, time remaining: 1s
+Rendered 429/450, time remaining: 1s
+Rendered 430/450, time remaining: 1s
+Rendered 431/450, time remaining: 1s
+Rendered 432/450, time remaining: 1s
+Rendered 433/450, time remaining: 1s
+Rendered 433/450, time remaining: 1s
+Rendered 434/450, time remaining: 0s
+Rendered 435/450, time remaining: 0s
+Rendered 436/450, time remaining: 0s
+Rendered 437/450, time remaining: 0s
+Rendered 438/450, time remaining: 0s
+Rendered 439/450, time remaining: 0s
+Rendered 440/450, time remaining: 0s
+Rendered 441/450, time remaining: 0s
+Rendered 442/450, time remaining: 0s
+Rendered 443/450, time remaining: 0s
+Rendered 443/450, time remaining: 0s
+Rendered 444/450, time remaining: 0s
+Rendered 445/450, time remaining: 0s
+Rendered 446/450, time remaining: 0s
+Rendered 447/450, time remaining: 0s
+Rendered 448/450, time remaining: 0s
+Rendered 449/450, time remaining: 0s
+Encoded 314/450
+Encoded 328/450
+Encoded 358/450
+Encoded 360/450
+Encoded 450/450
+[34m○                    out/speed-camera-full.mp4[39m [90m2.2 MB[39m

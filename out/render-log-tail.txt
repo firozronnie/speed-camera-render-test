@@ -1,154 +1,35 @@
-aining: 43s
-Rendered 1691/1732, time remaining: 43s
-Rendered 1691/1732, time remaining: 43s
-Rendered 1692/1732, time remaining: 42s
-Rendered 1692/1732, time remaining: 42s
-Rendered 1692/1732, time remaining: 42s
-Rendered 1693/1732, time remaining: 41s
-Rendered 1693/1732, time remaining: 41s
-Rendered 1693/1732, time remaining: 41s
-Rendered 1694/1732, time remaining: 40s
-Rendered 1694/1732, time remaining: 40s
-Rendered 1694/1732, time remaining: 40s
-Rendered 1695/1732, time remaining: 39s
-Rendered 1695/1732, time remaining: 39s
-Rendered 1695/1732, time remaining: 39s
-Rendered 1696/1732, time remaining: 38s
-Rendered 1696/1732, time remaining: 38s
-Rendered 1696/1732, time remaining: 38s
-Rendered 1697/1732, time remaining: 36s
-Rendered 1697/1732, time remaining: 36s
-Rendered 1697/1732, time remaining: 36s
-Rendered 1698/1732, time remaining: 35s
-Rendered 1698/1732, time remaining: 35s
-Rendered 1698/1732, time remaining: 35s
-Rendered 1699/1732, time remaining: 34s
-Rendered 1699/1732, time remaining: 34s
-Rendered 1699/1732, time remaining: 34s
-Rendered 1699/1732, time remaining: 34s
-Rendered 1700/1732, time remaining: 33s
-Rendered 1700/1732, time remaining: 33s
-Rendered 1700/1732, time remaining: 33s
-Rendered 1701/1732, time remaining: 32s
-Rendered 1701/1732, time remaining: 32s
-Rendered 1701/1732, time remaining: 32s
-Rendered 1702/1732, time remaining: 31s
-Rendered 1702/1732, time remaining: 31s
-Rendered 1702/1732, time remaining: 31s
-Rendered 1703/1732, time remaining: 30s
-Rendered 1703/1732, time remaining: 30s
-Rendered 1703/1732, time remaining: 30s
-Rendered 1704/1732, time remaining: 29s
-Rendered 1704/1732, time remaining: 29s
-Rendered 1704/1732, time remaining: 29s
-Rendered 1705/1732, time remaining: 28s
-Rendered 1705/1732, time remaining: 28s
-Rendered 1705/1732, time remaining: 28s
-Rendered 1705/1732, time remaining: 28s
-Rendered 1706/1732, time remaining: 27s
-Rendered 1706/1732, time remaining: 27s
-Rendered 1706/1732, time remaining: 27s
-Rendered 1707/1732, time remaining: 26s
-Rendered 1707/1732, time remaining: 26s
-Rendered 1707/1732, time remaining: 26s
-Rendered 1707/1732, time remaining: 26s
-Rendered 1708/1732, time remaining: 25s
-Rendered 1708/1732, time remaining: 25s
-Rendered 1708/1732, time remaining: 25s
-Rendered 1709/1732, time remaining: 24s
-Rendered 1709/1732, time remaining: 24s
-Rendered 1709/1732, time remaining: 24s
-Rendered 1709/1732, time remaining: 24s
-Rendered 1710/1732, time remaining: 23s
-Rendered 1710/1732, time remaining: 23s
-Rendered 1710/1732, time remaining: 23s
-Rendered 1711/1732, time remaining: 22s
-Rendered 1711/1732, time remaining: 22s
-Rendered 1711/1732, time remaining: 22s
-Rendered 1711/1732, time remaining: 22s
-Rendered 1712/1732, time remaining: 21s
-Rendered 1712/1732, time remaining: 21s
-Rendered 1712/1732, time remaining: 21s
-Rendered 1713/1732, time remaining: 19s
-Rendered 1713/1732, time remaining: 19s
-Rendered 1713/1732, time remaining: 19s
-Rendered 1713/1732, time remaining: 19s
-Rendered 1714/1732, time remaining: 18s
-Rendered 1714/1732, time remaining: 18s
-Rendered 1714/1732, time remaining: 18s
-Rendered 1714/1732, time remaining: 18s
-Rendered 1715/1732, time remaining: 17s
-Rendered 1715/1732, time remaining: 17s
-Rendered 1715/1732, time remaining: 17s
-Rendered 1715/1732, time remaining: 17s
-Rendered 1716/1732, time remaining: 16s
-Rendered 1716/1732, time remaining: 16s
-Rendered 1716/1732, time remaining: 16s
-Rendered 1717/1732, time remaining: 15s
-Rendered 1717/1732, time remaining: 15s
-Rendered 1717/1732, time remaining: 15s
-Rendered 1717/1732, time remaining: 15s
-Rendered 1718/1732, time remaining: 14s
-Rendered 1718/1732, time remaining: 14s
-Rendered 1718/1732, time remaining: 14s
-Rendered 1718/1732, time remaining: 14s
-Rendered 1719/1732, time remaining: 13s
-Rendered 1719/1732, time remaining: 13s
-Rendered 1719/1732, time remaining: 13s
-Rendered 1719/1732, time remaining: 13s
-Rendered 1720/1732, time remaining: 12s
-Rendered 1720/1732, time remaining: 12s
-Rendered 1720/1732, time remaining: 12s
-Rendered 1720/1732, time remaining: 12s
-Rendered 1721/1732, time remaining: 11s
-Rendered 1721/1732, time remaining: 11s
-Rendered 1721/1732, time remaining: 11s
-Rendered 1721/1732, time remaining: 11s
-Rendered 1722/1732, time remaining: 10s
-Rendered 1722/1732, time remaining: 10s
-Rendered 1722/1732, time remaining: 10s
-Rendered 1722/1732, time remaining: 10s
-Rendered 1723/1732, time remaining: 9s
-Rendered 1723/1732, time remaining: 9s
-Rendered 1723/1732, time remaining: 9s
-Rendered 1723/1732, time remaining: 9s
-Rendered 1724/1732, time remaining: 8s
-Rendered 1724/1732, time remaining: 8s
-Rendered 1724/1732, time remaining: 8s
-Rendered 1724/1732, time remaining: 8s
-Rendered 1725/1732, time remaining: 7s
-Rendered 1725/1732, time remaining: 7s
-Rendered 1725/1732, time remaining: 7s
-Rendered 1725/1732, time remaining: 7s
-Rendered 1726/1732, time remaining: 6s
-Rendered 1726/1732, time remaining: 6s
-Rendered 1726/1732, time remaining: 6s
-Rendered 1726/1732, time remaining: 6s
-Rendered 1727/1732, time remaining: 5s
-Rendered 1727/1732, time remaining: 5s
-Rendered 1727/1732, time remaining: 5s
-Rendered 1727/1732, time remaining: 5s
-Rendered 1727/1732, time remaining: 5s
-Rendered 1728/1732, time remaining: 4s
-Rendered 1728/1732, time remaining: 4s
-Rendered 1728/1732, time remaining: 4s
-Rendered 1728/1732, time remaining: 4s
-Rendered 1729/1732, time remaining: 3s
-Rendered 1729/1732, time remaining: 3s
-Rendered 1729/1732, time remaining: 3s
-Rendered 1729/1732, time remaining: 3s
-Rendered 1730/1732, time remaining: 2s
-Rendered 1730/1732, time remaining: 2s
-Rendered 1730/1732, time remaining: 2s
-Rendered 1730/1732, time remaining: 2s
-Rendered 1731/1732, time remaining: 1s
-Rendered 1731/1732, time remaining: 1s
-Rendered 1731/1732, time remaining: 1s
-Rendered 1731/1732, time remaining: 1s
-Encoded 1345/1732
-Encoded 1350/1732
-Encoded 1361/1732
-Encoded 1374/1732
-Encoded 1386/1732
-Encoded 1732/1732
-[34m○                    out/speed-camera-full.mp4[39m [90m91.4 MB[39m
+Bundling 6%
+Bundling 21%
+Bundling 32%
+Bundling 43%
+Bundling 54%
+Bundling 65%
+Bundling 70%
+Bundling 75%
+Bundling 80%
+Bundling 85%
+Bundling 91%
+Bundling 98%
+Bundling 100%
+Getting composition
+⚡️ Cached bundle. Subsequent renders will be faster.
+
+[31mAn error occurred:[39m
+[31m[41m[37m Error [39m[31m[49m[39m [31mYou must pass a React component to registerRoot(), but undefined was passed.[39m
+
+at [4mnode_modules/remotion/dist/esm/index.mjs:15404[24m
+[90m15402[39m │ [90mvar listeners5 = [];[39m
+[90m15403[39m │ [90mvar registerRoot = (comp) => {[39m
+15404 │   if (!comp) {
+[90m15405[39m │ [90m    throw new Error(`You must pass a React component to registerRoot(), but ${JSON.stringify(comp)} was passed.`);[39m
+[90m15406[39m │ [90m  }[39m
+[90m15407[39m │ [90m  if (Root) {[39m
+
+
+at [4msrc/index.ts:2[24m
+2 │ import {RemotionRoot} from './Root';
+[90m3[39m │ 
+[90m4[39m │ [90mregisterRoot(RemotionRoot);[39m
+[90m5[39m │ 
+[90mat __webpack_require__ [94m(webpack/bootstrap:18)[39m[90m[39m
+[90mat [94m(webpack/startup:5)[39m[90m[39m

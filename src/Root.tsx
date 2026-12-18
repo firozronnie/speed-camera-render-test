@@ -76,14 +76,15 @@
              <rect x="0" y="900" width="1080" height="120" fill="#263238" />
              {/* Zebra crossing */}
              <g stroke="#000" strokeWidth="4"><line x1="100" y1="960" x2="980" y2="960" /><line x1="100" y1="980" x2="980" y2="980" /></g>
+             <rect x="0" y="1020" width="1080" height="900" fill="#FDE68A" />
              {/* Stick character: white head, orange jacket, walking arms/legs, holding phone */}
              <g fill="#FFF" transform={`translate(${charX} 1280) scale(3.2)`}>
-               <circle cx="0" cy="0" r="38" />
+               <circle cx="0" cy="0" r="38" stroke="#000" strokeWidth="3" />
                <circle cx="-18" cy="-12" r="6" fill="#000" />
                <circle cx="18" cy="-12" r="6" fill="#000" />
-               <line x1="-22" y1="-18" x2="22" y2="-18" stroke="#000" strokeWidth="2" />
-               <line x1="-22" y1="18" x2="22" y2="18" stroke="#000" strokeWidth="2" />
-               <path d={f < 150 ? "M-18,-12 Q0,0 18,-12" : f < 300 ? "M-18,-12 Q0,-24 18,-12" : "M-18,-12 Q0,0 18,-12"} stroke="#000" strokeWidth="2" fill="none" />
+               <line x1="-24" y1="-24" x2="-8" y2="-20" stroke="#000" strokeWidth="3" /><line x1="8" y1="-20" x2="24" y2="-24" stroke="#000" strokeWidth="3" />
+               
+               <path d={f < 150 ? "M-16,12 Q0,26 16,12" : f < 300 ? "M-10,20 Q0,6 10,20" : "M-16,12 Q0,26 16,12"} stroke="#000" strokeWidth="3" fill="none" />
                <rect x="-50" y="20" width="100" height="60" fill="#FF9800" opacity="0.9" />
                <line x1="0" y1="40" x2="15" y2="80" stroke="#000" strokeWidth="4" />
                <line x1="0" y1="40" x2="-15" y2="80" stroke="#000" strokeWidth="4" />

@@ -10,4 +10,4 @@ return <AbsoluteFill style={{background:'linear-gradient(#87ceeb,#fde68a)',overf
 </div>
 <div style={{position:'absolute',bottom:180,width:'100%',textAlign:'center',fontSize:64,fontWeight:900,color:'#fff',textShadow:'0 4px 12px #000',fontFamily:'sans-serif'}}>{f<150?'STUCK... WHY?':f<300?'ONE TAP BRAKE':'THE WAVE GROWS'}</div>
 </AbsoluteFill>};
-export const Root=()=><Composition id="SpeedCameraFull" component={Scene} durationInFrames={450} fps={30} width={1080} height={1920}/>;
+export const RemotionRoot=()=><Composition id="SpeedCameraFull" component={Scene} durationInFrames={450} fps={30} width={1080} height={1920}/>;

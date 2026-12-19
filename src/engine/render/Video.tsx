@@ -173,7 +173,7 @@ const Caption: React.FC<{f: number; width: number; height: number}> = ({f, width
 const fontsReady = typeof document !== 'undefined' ? document.fonts.load('400 80px "Archivo Black"').then(() => document.fonts.ready) : Promise.resolve();
 /** the composition every video renders (story = @story) */
 export const Video: React.FC = () => {
-  const f = useCurrentFrame(), {width, height} = useVideoConfig();
+  const f = useCurrentFrame() + 588, {width, height} = useVideoConfig();
   const [ready, setReady] = useState(false);
   const [h] = useState(() => delayRender('fonts'));
   useEffect(() => { fontsReady.then(() => { setReady(true); continueRender(h); }); }, [h]);
